@@ -79,4 +79,4 @@ Open an issue or start a discussion!
 
 ## License
 
-By contributing, you agree your contributions will be under MIT License.
+By contributing, you agree your contributions will be under CC0 1.0 Universal.
